@@ -6,6 +6,8 @@
 
 **Aorus Minimal Center** es un panel de control ligero, rápido y de código abierto para laptops **Gigabyte / AORUS**, diseñado como alternativa al *AORUS Control Center* oficial cuando la tarjeta gráfica dedicada (RTX) presenta fallos, está deshabilitada o simplemente buscas una herramienta sin sobrecarga ni procesos pesados en segundo plano.
 
+![Aorus Minimal Center - Smart Dashboard](dashboard.png)
+
 ---
 
 ## Características Principales
