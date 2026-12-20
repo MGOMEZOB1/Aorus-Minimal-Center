@@ -8,6 +8,8 @@
 
 ![Aorus Minimal Center - Smart Dashboard](dashboard.png)
 
+![Aorus Minimal Center - Fan Control](fan_control.png)
+
 ---
 
 ## Características Principales
